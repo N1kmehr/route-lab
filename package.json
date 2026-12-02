@@ -1,0 +1,1 @@
+{"name":"route-lab","version":"1.0.0","private":true,"type":"module","description":"Interactive BFS and A* pathfinding lab","scripts":{"test":"node --test tests/*.test.js","dev":"python3 -m http.server 3000"},"license":"MIT"}
