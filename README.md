@@ -1,5 +1,7 @@
 # RouteLab
 
+**[Try the live project](https://nikmehr-portfolio.vercel.app/projects/route-lab/)** · **[Portfolio](https://nikmehr-portfolio.vercel.app/)**
+
 An interactive lab for exploring breadth-first search and A* on an editable grid.
 
 ## Features
